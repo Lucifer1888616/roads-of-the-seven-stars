@@ -1,0 +1,179 @@
+{
+ "id": "saturn",
+ "name": "Saturnian Black Cube Causeway",
+ "theme": "saturn",
+ "music": "saturn",
+ "blurb": "Impossible geometry under an artificial sky. You are being watched.",
+ "surface": "metal",
+ "weather": "static",
+ "colors": {
+  "ground": [
+   "#181028",
+   "#1e1432"
+  ],
+  "road": [
+   "#383048",
+   "#403852"
+  ],
+  "rumble": [
+   "#b850f8",
+   "#100818"
+  ],
+  "lane": "#b850f8",
+  "fog": "#380c58"
+ },
+ "sections": [
+  [
+   140,
+   0,
+   0
+  ],
+  [
+   90,
+   0,
+   20
+  ],
+  [
+   90,
+   0,
+   -20
+  ],
+  [
+   120,
+   5,
+   0
+  ],
+  [
+   120,
+   -5,
+   0
+  ],
+  [
+   60,
+   0,
+   10
+  ],
+  [
+   60,
+   0,
+   -10
+  ],
+  [
+   200,
+   0,
+   0
+  ],
+  [
+   80,
+   6,
+   12
+  ],
+  [
+   80,
+   -6,
+   -12
+  ],
+  [
+   140,
+   2,
+   0
+  ],
+  [
+   100,
+   -3,
+   8
+  ],
+  [
+   100,
+   3,
+   -8
+  ],
+  [
+   140,
+   0,
+   0
+  ]
+ ],
+ "patches": [],
+ "scenery": [
+  {
+   "sprites": [
+    "watcher",
+    "lamp_post",
+    "watcher"
+   ],
+   "every": 9,
+   "near": 8,
+   "far": 10,
+   "side": 0
+  },
+  {
+   "sprites": [
+    "black_monolith",
+    "cube_float"
+   ],
+   "every": 11,
+   "near": 12,
+   "far": 30,
+   "side": 0
+  }
+ ],
+ "landmarks": [
+  [
+   0.2,
+   "cube_float",
+   -9
+  ],
+  [
+   0.2,
+   "cube_float",
+   9
+  ],
+  [
+   0.55,
+   "black_monolith",
+   -9
+  ],
+  [
+   0.55,
+   "black_monolith",
+   9
+  ],
+  [
+   0.9,
+   "cube_float",
+   10
+  ]
+ ],
+ "traffic": [
+  "cubedrone",
+  "hover"
+ ],
+ "traffic_density": 1.0,
+ "oncoming": true,
+ "hazards": [
+  [
+   "barrier",
+   10
+  ],
+  [
+   "oil",
+   6
+  ],
+  [
+   "drift",
+   6,
+   "cube_float"
+  ]
+ ],
+ "opponents": [
+  "cubelegion",
+  "cubelegion",
+  "cubelegion",
+  "cubelegion",
+  "blackscale",
+  "orion",
+  "cubelegion"
+ ],
+ "enforcer": true
+}

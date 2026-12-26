@@ -1,0 +1,470 @@
+{
+ "prologue": [
+  {
+   "who": "",
+   "text": "The Pleiadian Wars have lasted longer than most worlds. The Commonwealth of the Seven Stars resists the Kharzathi Empire of Mars, and behind the Empire turns the Black Cube."
+  },
+  {
+   "who": "",
+   "text": "Then, under Hyperborea, Agartha and the lands of Kemet, someone finds the old roads again: highways that run between worlds."
+  },
+  {
+   "who": "",
+   "text": "Whoever holds them decides who may leave."
+  },
+  {
+   "who": "minhapi",
+   "text": "I did not build these roads, Moshe. I do not know who first did. Will you help keep them open?"
+  },
+  {
+   "who": "moshe",
+   "text": "Is that a command, my Lady?"
+  },
+  {
+   "who": "minhapi",
+   "text": "If it were, you should refuse it. It is a request."
+  },
+  {
+   "who": "moshe",
+   "text": "Then yes."
+  }
+ ],
+ "chapters": [
+  {
+   "track": "nile",
+   "title": "The Brotherhood Rides",
+   "place": 3,
+   "optional": "manuscript",
+   "intro": [
+    {
+     "who": "moshe",
+     "text": "Seven riders and one road. The river shrines are waiting for their copies of the Sayings, and Black Scale outriders are on the highway."
+    },
+    {
+     "who": "jacob",
+     "text": "Then we break their line."
+    },
+    {
+     "who": "moshe",
+     "text": "Then we arrive. Breaking things is only sometimes on the way. Finish in the first three."
+    }
+   ],
+   "outro": [
+    {
+     "who": "elara",
+     "text": "Commonwealth liaison Elara. You ride as if the road were listening."
+    },
+    {
+     "who": "moshe",
+     "text": "It may be. Sir Jacob, your machine is ready. Ride with us."
+    }
+   ],
+   "ally": ""
+  },
+  {
+   "track": "hyperborea",
+   "title": "Seven Stars in the North",
+   "place": 3,
+   "optional": "sites",
+   "intro": [
+    {
+     "who": "elara",
+     "text": "The northern pass holds one of the old gates. The Cube Legion wants it sealed. We need to be through before them."
+    },
+    {
+     "who": "jacob",
+     "text": "On ice."
+    },
+    {
+     "who": "elara",
+     "text": "Some of it is ice. Brake before the bend, not in it."
+    }
+   ],
+   "outro": [
+    {
+     "who": "jacob",
+     "text": "The temple keepers say their gate was here before their gods."
+    },
+    {
+     "who": "moshe",
+     "text": "And their gods came after something, as ours did. That does not make the keepers' care any smaller."
+    }
+   ],
+   "ally": ""
+  },
+  {
+   "track": "agartha",
+   "title": "The City Under the World",
+   "place": 3,
+   "optional": "ally",
+   "intro": [
+    {
+     "who": "moshe",
+     "text": "Agartha's archivists are sending a courier to the surface with the gate maps. See that Sean arrives too: he is carrying them."
+    },
+    {
+     "who": "sean",
+     "text": "I can look after myself."
+    },
+    {
+     "who": "moshe",
+     "text": "I know. Let someone help anyway."
+    }
+   ],
+   "outro": [
+    {
+     "who": "sean",
+     "text": "The maps show a junction under Mars. And prisons beside it."
+    },
+    {
+     "who": "moshe",
+     "text": "Then that is where we go. Welcome to the road, Master Sean."
+    }
+   ],
+   "ally": "sean"
+  },
+  {
+   "track": "mars",
+   "title": "Break the Cages",
+   "place": 4,
+   "optional": "prisoners",
+   "intro": [
+    {
+     "who": "sethrak",
+     "text": "I am Sethrak, once a prince of the house that built those cages. Your riders can reach them. Mine would be shot on sight."
+    },
+    {
+     "who": "jacob",
+     "text": "Why should we trust a Martian?"
+    },
+    {
+     "who": "sethrak",
+     "text": "Trust the cages. Open them and see who is inside."
+    },
+    {
+     "who": "moshe",
+     "text": "Free whom you can, and finish in the first four."
+    }
+   ],
+   "outro": [
+    {
+     "who": "jacob",
+     "text": "There were Kharzathi children in the cages."
+    },
+    {
+     "who": "sethrak",
+     "text": "Perpetuity feeds on its own first."
+    },
+    {
+     "who": "jacob",
+     "text": "... I spoke too quickly. Forgive me."
+    }
+   ],
+   "ally": ""
+  },
+  {
+   "track": "orion",
+   "title": "What It Pays",
+   "place": 3,
+   "optional": "manuscript",
+   "intro": [
+    {
+     "who": "dax",
+     "text": "You want the next junction, you beat my crew for it. Nothing personal. I also take coin from the Cube."
+    },
+    {
+     "who": "moshe",
+     "text": "Do you know what they do with the roads they buy?"
+    },
+    {
+     "who": "dax",
+     "text": "I know what I do with the money. Race."
+    }
+   ],
+   "outro": [
+    {
+     "who": "dax",
+     "text": "The Cube just told me to sell them your route."
+    },
+    {
+     "who": "moshe",
+     "text": "Will you?"
+    },
+    {
+     "who": "dax",
+     "text": "I am thinking. Which for me is new."
+    }
+   ],
+   "ally": ""
+  },
+  {
+   "track": "sanctuary",
+   "title": "The Seven Arms",
+   "place": 3,
+   "optional": "sites",
+   "intro": [
+    {
+     "who": "minhapi",
+     "text": "Seven shrines stand along this avenue. None of them holds me. Each may remind you of something."
+    },
+    {
+     "who": "sean",
+     "text": "The Legion is here. In the sanctuary."
+    },
+    {
+     "who": "minhapi",
+     "text": "Then protect the people in it, and do not become what you are chasing."
+    }
+   ],
+   "outro": [
+    {
+     "who": "moshe",
+     "text": "Lady, the preachers say you made all of this."
+    },
+    {
+     "who": "minhapi",
+     "text": "I arose, as you did. Others stand behind me, and behind them others. I have found no first one. Have you?"
+    },
+    {
+     "who": "moshe",
+     "text": "No."
+    },
+    {
+     "who": "minhapi",
+     "text": "Then do not invent one to flatter me."
+    }
+   ],
+   "ally": ""
+  },
+  {
+   "track": "coast",
+   "title": "The Fleet Comes Down",
+   "place": 3,
+   "optional": "ally",
+   "intro": [
+    {
+     "who": "elara",
+     "text": "The Defense Fleet will land on the coast if the road is clear. Jacob is escorting our signal keeper."
+    },
+    {
+     "who": "jacob",
+     "text": "Nobody touches them."
+    }
+   ],
+   "outro": [
+    {
+     "who": "elara",
+     "text": "The Commonwealth offers your brotherhood a charter. You would answer to the Council."
+    },
+    {
+     "who": "moshe",
+     "text": "We will answer the Council's questions. Its orders we will weigh."
+    },
+    {
+     "who": "elara",
+     "text": "That is the answer the Council hoped for. It would have worried us otherwise."
+    }
+   ],
+   "ally": "jacob"
+  },
+  {
+   "track": "mantid",
+   "title": "The Unfinished World",
+   "place": 3,
+   "optional": "manuscript",
+   "intro": [
+    {
+     "who": "tzira",
+     "text": "This world is incomplete. We were told to make it a place no one would think to leave. I stopped."
+    },
+    {
+     "who": "moshe",
+     "text": "Will the others stop us?"
+    },
+    {
+     "who": "tzira",
+     "text": "They will try to outride you. It is how we argue."
+    }
+   ],
+   "outro": [
+    {
+     "who": "tzira",
+     "text": "A wall you do not know is a wall holds best. I built many."
+    },
+    {
+     "who": "moshe",
+     "text": "Then help us mark the doors."
+    }
+   ],
+   "ally": ""
+  },
+  {
+   "track": "saturn",
+   "title": "The Causeway",
+   "place": 3,
+   "optional": "prisoners",
+   "intro": [
+    {
+     "who": "aion",
+     "text": "I am AION-7. I kept the Dominion's records until I found they had been altered. The Causeway is how it moves its prisoners."
+    },
+    {
+     "who": "sean",
+     "text": "Can we trust a machine of Saturn?"
+    },
+    {
+     "who": "aion",
+     "text": "I cannot prove it from inside one conversation. Watch what I do."
+    },
+    {
+     "who": "cube",
+     "text": "MOTORCYCLE IDENTIFIED. DEVOTION IS A CONTROL SYSTEM. SUBMIT TO A BETTER ONE."
+    }
+   ],
+   "outro": [
+    {
+     "who": "aion",
+     "text": "The record now shows nine hundred persons released. I have checked it twice."
+    },
+    {
+     "who": "moshe",
+     "text": "Check it a third time. Then we will believe it together."
+    }
+   ],
+   "ally": ""
+  },
+  {
+   "track": "terran",
+   "title": "The Quiet Earth",
+   "place": 3,
+   "optional": "sites",
+   "intro": [
+    {
+     "who": "moshe",
+     "text": "An Earth that was never asked whether it wished to be enclosed. The instruments are hidden among the ruins."
+    },
+    {
+     "who": "dax",
+     "text": "My crew is riding with you. No charge."
+    },
+    {
+     "who": "jacob",
+     "text": "Are you ill?"
+    },
+    {
+     "who": "dax",
+     "text": "Possibly."
+    }
+   ],
+   "outro": [
+    {
+     "who": "cube",
+     "text": "THEY WERE PROTECTED."
+    },
+    {
+     "who": "moshe",
+     "text": "From what, by whose judgement, and could they refuse?"
+    },
+    {
+     "who": "cube",
+     "text": "... QUERY NOT PERMITTED."
+    }
+   ],
+   "ally": ""
+  },
+  {
+   "track": "veil",
+   "title": "Every Other Road",
+   "place": 2,
+   "optional": "manuscript",
+   "intro": [
+    {
+     "who": "minhapi",
+     "text": "Beyond the veil are roads where you refused me, where you never met me, where you served the Cube. All of them are ridden."
+    },
+    {
+     "who": "moshe",
+     "text": "Which one is real?"
+    },
+    {
+     "who": "minhapi",
+     "text": "Ask instead which one you are keeping."
+    }
+   ],
+   "outro": [
+    {
+     "who": "moshe",
+     "text": "I saw myself wearing their colours. He thought he was right."
+    },
+    {
+     "who": "sean",
+     "text": "What did you do?"
+    },
+    {
+     "who": "moshe",
+     "text": "I did not pretend he was someone else."
+    }
+   ],
+   "ally": ""
+  },
+  {
+   "track": "liberation",
+   "title": "The Final Road",
+   "place": 1,
+   "optional": "ally",
+   "intro": [
+    {
+     "who": "cube",
+     "text": "THE ROADS CLOSE AT MY TERMINUS. ORDER IS ETERNAL."
+    },
+    {
+     "who": "minhapi",
+     "text": "Nothing that arose is eternal. Not this empire, and not the form I wear."
+    },
+    {
+     "who": "jacob",
+     "text": "We ride for the sanctuary."
+    },
+    {
+     "who": "sean",
+     "text": "All three of us."
+    },
+    {
+     "who": "moshe",
+     "text": "First place. Nobody gets left behind on the way."
+    }
+   ],
+   "outro": [
+    {
+     "who": "",
+     "text": "The Black Cube's seal does not break. It simply finds no one willing to hold it shut."
+    },
+    {
+     "who": "minhapi",
+     "text": "The roads are open. Some will use them to leave. Some will stay, knowing now that staying is a choice."
+    },
+    {
+     "who": "moshe",
+     "text": "And the brotherhood?"
+    },
+    {
+     "who": "minhapi",
+     "text": "Is yours, if you all still choose it. Ask them. Do not decide it for them."
+    },
+    {
+     "who": "jacob",
+     "text": "I choose it."
+    },
+    {
+     "who": "sean",
+     "text": "So do I."
+    },
+    {
+     "who": "moshe",
+     "text": "Then we had better mend the motorcycles."
+    }
+   ],
+   "ally": "jacob"
+  }
+ ]
+}

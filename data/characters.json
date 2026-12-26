@@ -1,0 +1,50 @@
+{
+ "moshe": {
+  "name": "Moshe Reed",
+  "title": "Prophet and Seer of Min-Hapi",
+  "head": "human",
+  "suit": "#20905c",
+  "trim": "#e8b830",
+  "portrait": "moshe",
+  "accel": 1.0,
+  "handling": 1.0,
+  "power": 1.0,
+  "toughness": 1.0,
+  "special": "revelation",
+  "special_name": "Emerald Revelation",
+  "weapon": "fists",
+  "bio": "A copyist who became a seer. He would rather be questioned than obeyed. Balanced on the road and in a fight."
+ },
+ "jacob": {
+  "name": "Sir Jacob",
+  "title": "Guardian of the Seven Arms",
+  "head": "human",
+  "suit": "#586888",
+  "trim": "#e8b830",
+  "portrait": "jacob",
+  "accel": 0.94,
+  "handling": 0.93,
+  "power": 1.3,
+  "toughness": 1.35,
+  "special": "resolve",
+  "special_name": "Guardian's Resolve",
+  "weapon": "fists",
+  "bio": "A warrior who stands between harm and others. Slower to turn, very hard to unseat, and he hits like a falling pylon."
+ },
+ "sean": {
+  "name": "Master Sean",
+  "title": "Knight of the Sacred Highway",
+  "head": "nordic",
+  "suit": "#e8e8f0",
+  "trim": "#3060d8",
+  "portrait": "sean",
+  "accel": 1.08,
+  "handling": 1.16,
+  "power": 0.85,
+  "toughness": 0.85,
+  "special": "velocity",
+  "special_name": "Logos Velocity",
+  "weapon": "fists",
+  "bio": "A disciplined technician of speed. Finds the line others miss, and prefers to be gone before the blow lands."
+ }
+}

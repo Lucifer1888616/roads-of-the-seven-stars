@@ -1,0 +1,166 @@
+{
+ "id": "coast",
+ "name": "Pleiadian Celestial Coast",
+ "theme": "coast",
+ "music": "coast",
+ "blurb": "Turquoise sea, white cities and long mountain sweepers.",
+ "surface": "asphalt",
+ "weather": "none",
+ "colors": {
+  "ground": [
+   "#58c078",
+   "#4cb46c"
+  ],
+  "road": [
+   "#8890a0",
+   "#9098a8"
+  ],
+  "rumble": [
+   "#2878d8",
+   "#f8f8ff"
+  ],
+  "lane": "#e8e8e8",
+  "fog": "#c8f0ff"
+ },
+ "sections": [
+  [
+   80,
+   0,
+   0
+  ],
+  [
+   120,
+   -3,
+   14
+  ],
+  [
+   120,
+   3,
+   -14
+  ],
+  [
+   100,
+   -4,
+   20
+  ],
+  [
+   80,
+   4,
+   0
+  ],
+  [
+   60,
+   0,
+   -20
+  ],
+  [
+   160,
+   2,
+   0
+  ],
+  [
+   90,
+   -5,
+   12
+  ],
+  [
+   90,
+   5,
+   -12
+  ],
+  [
+   140,
+   -2,
+   24
+  ],
+  [
+   80,
+   0,
+   -30
+  ],
+  [
+   120,
+   3,
+   6
+  ],
+  [
+   160,
+   -1,
+   0
+  ],
+  [
+   100,
+   0,
+   0
+  ]
+ ],
+ "patches": [],
+ "scenery": [
+  {
+   "sprites": [
+    "emerald_tree",
+    "palm",
+    "rock",
+    "lamp_post"
+   ],
+   "every": 6,
+   "near": 9,
+   "far": 16,
+   "side": 0
+  },
+  {
+   "sprites": [
+    "white_city",
+    "flyer",
+    "column"
+   ],
+   "every": 29,
+   "near": 18,
+   "far": 36,
+   "side": 0
+  }
+ ],
+ "landmarks": [
+  [
+   0.3,
+   "white_city",
+   -22
+  ],
+  [
+   0.6,
+   "flyer",
+   9
+  ],
+  [
+   0.92,
+   "statue_minhapi",
+   -12
+  ]
+ ],
+ "traffic": [
+  "hover",
+  "sedan"
+ ],
+ "traffic_density": 0.9,
+ "oncoming": true,
+ "hazards": [
+  [
+   "debris",
+   4
+  ],
+  [
+   "oil",
+   4
+  ]
+ ],
+ "opponents": [
+  "pleiadian",
+  "pleiadian",
+  "pleiadian",
+  "orion",
+  "brotherhood",
+  "mantid",
+  "cubelegion"
+ ],
+ "enforcer": false
+}

@@ -1,0 +1,177 @@
+{
+ "id": "nile",
+ "name": "Highway of the Emerald Nile",
+ "theme": "nile",
+ "music": "nile",
+ "blurb": "Desert road along the river: palms, pyramids and the Lady's colossi.",
+ "surface": "asphalt",
+ "weather": "none",
+ "colors": {
+  "ground": [
+   "#d8b068",
+   "#c8a058"
+  ],
+  "road": [
+   "#686870",
+   "#70707a"
+  ],
+  "rumble": [
+   "#20a070",
+   "#f0e8d0"
+  ],
+  "lane": "#e8e8e8",
+  "fog": "#f8e0a8"
+ },
+ "sections": [
+  [
+   100,
+   0,
+   0
+  ],
+  [
+   120,
+   2,
+   0
+  ],
+  [
+   80,
+   0,
+   8
+  ],
+  [
+   120,
+   -3,
+   -8
+  ],
+  [
+   90,
+   0,
+   0
+  ],
+  [
+   140,
+   1.5,
+   12
+  ],
+  [
+   100,
+   4,
+   0
+  ],
+  [
+   80,
+   0,
+   -12
+  ],
+  [
+   150,
+   -2,
+   0
+  ],
+  [
+   120,
+   0,
+   6
+  ],
+  [
+   100,
+   3,
+   -6
+  ],
+  [
+   140,
+   -4,
+   0
+  ],
+  [
+   100,
+   0,
+   0
+  ]
+ ],
+ "patches": [],
+ "scenery": [
+  {
+   "sprites": [
+    "palm",
+    "palm",
+    "reeds",
+    "palm",
+    "rock"
+   ],
+   "every": 5,
+   "near": 9,
+   "far": 16,
+   "side": 0
+  },
+  {
+   "sprites": [
+    "house_nile",
+    "obelisk",
+    "column",
+    "palm"
+   ],
+   "every": 19,
+   "near": 14,
+   "far": 28,
+   "side": 0
+  },
+  {
+   "sprites": [
+    "pyramid"
+   ],
+   "every": 83,
+   "near": 35,
+   "far": 60,
+   "side": 0
+  }
+ ],
+ "landmarks": [
+  [
+   0.04,
+   "statue_minhapi",
+   -13
+  ],
+  [
+   0.5,
+   "pylon",
+   12
+  ],
+  [
+   0.5,
+   "pylon",
+   -12
+  ],
+  [
+   0.93,
+   "statue_minhapi",
+   13
+  ]
+ ],
+ "traffic": [
+  "sedan",
+  "hauler"
+ ],
+ "traffic_density": 0.7,
+ "oncoming": true,
+ "hazards": [
+  [
+   "debris",
+   6
+  ],
+  [
+   "barrier",
+   3
+  ]
+ ],
+ "opponents": [
+  "brotherhood",
+  "orion",
+  "blackscale",
+  "orion",
+  "pleiadian",
+  "blackscale",
+  "brotherhood"
+ ],
+ "enforcer": false
+}

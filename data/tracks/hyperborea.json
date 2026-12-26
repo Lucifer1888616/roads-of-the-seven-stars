@@ -1,0 +1,175 @@
+{
+ "id": "hyperborea",
+ "name": "Hyperborean Mountain Pass",
+ "theme": "hyperborea",
+ "music": "hyperborea",
+ "blurb": "Climbing bends, ancient northern temples and black ice.",
+ "surface": "asphalt",
+ "weather": "snow",
+ "colors": {
+  "ground": [
+   "#e0e8f8",
+   "#c8d4ec"
+  ],
+  "road": [
+   "#585868",
+   "#60606e"
+  ],
+  "rumble": [
+   "#3050a0",
+   "#f8f8ff"
+  ],
+  "lane": "#e8e8e8",
+  "fog": "#c8d8f8"
+ },
+ "sections": [
+  [
+   80,
+   0,
+   0
+  ],
+  [
+   100,
+   3,
+   18
+  ],
+  [
+   80,
+   -3,
+   10
+  ],
+  [
+   90,
+   4,
+   12
+  ],
+  [
+   70,
+   0,
+   -6
+  ],
+  [
+   120,
+   -5,
+   16
+  ],
+  [
+   60,
+   0,
+   -22
+  ],
+  [
+   100,
+   3,
+   -14
+  ],
+  [
+   90,
+   -2,
+   0
+  ],
+  [
+   110,
+   5,
+   20
+  ],
+  [
+   120,
+   0,
+   -28
+  ],
+  [
+   100,
+   -4,
+   -6
+  ],
+  [
+   140,
+   2,
+   0
+  ],
+  [
+   90,
+   0,
+   0
+  ]
+ ],
+ "patches": [
+  [
+   0.2,
+   0.28,
+   "ice"
+  ],
+  [
+   0.55,
+   0.62,
+   "ice"
+  ],
+  [
+   0.75,
+   0.8,
+   "snow"
+  ]
+ ],
+ "scenery": [
+  {
+   "sprites": [
+    "pine",
+    "pine",
+    "pine",
+    "rock",
+    "runestone"
+   ],
+   "every": 4,
+   "near": 9,
+   "far": 18,
+   "side": 0
+  },
+  {
+   "sprites": [
+    "lodge",
+    "nordic_temple",
+    "runestone"
+   ],
+   "every": 31,
+   "near": 14,
+   "far": 26,
+   "side": 0
+  }
+ ],
+ "landmarks": [
+  [
+   0.45,
+   "nordic_temple",
+   -12
+  ],
+  [
+   0.92,
+   "statue_minhapi",
+   12
+  ]
+ ],
+ "traffic": [
+  "sled",
+  "sedan",
+  "hauler"
+ ],
+ "traffic_density": 0.6,
+ "oncoming": true,
+ "hazards": [
+  [
+   "debris",
+   8
+  ]
+ ],
+ "opponents": [
+  "pleiadian",
+  "pleiadian",
+  "brotherhood",
+  "orion",
+  "cubelegion",
+  "blackscale",
+  "pleiadian"
+ ],
+ "enforcer": false
+}

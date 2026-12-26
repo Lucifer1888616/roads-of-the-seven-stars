@@ -1,0 +1,192 @@
+{
+ "id": "terran",
+ "name": "Terran Enclosure",
+ "theme": "terran",
+ "music": "terran",
+ "blurb": "A decaying Earth whose ruins hide the Enclosure's instruments.",
+ "surface": "asphalt",
+ "weather": "rain",
+ "colors": {
+  "ground": [
+   "#706858",
+   "#686050"
+  ],
+  "road": [
+   "#505050",
+   "#585656"
+  ],
+  "rumble": [
+   "#989088",
+   "#383838"
+  ],
+  "lane": "#d8c850",
+  "fog": "#a89098"
+ },
+ "sections": [
+  [
+   100,
+   0,
+   0
+  ],
+  [
+   140,
+   2,
+   6
+  ],
+  [
+   60,
+   -5,
+   0
+  ],
+  [
+   100,
+   0,
+   -6
+  ],
+  [
+   60,
+   0,
+   14
+  ],
+  [
+   40,
+   0,
+   -14
+  ],
+  [
+   140,
+   -2,
+   0
+  ],
+  [
+   70,
+   6,
+   0
+  ],
+  [
+   90,
+   0,
+   8
+  ],
+  [
+   90,
+   -4,
+   -8
+  ],
+  [
+   140,
+   3,
+   10
+  ],
+  [
+   60,
+   0,
+   -10
+  ],
+  [
+   120,
+   -3,
+   0
+  ],
+  [
+   80,
+   5,
+   0
+  ],
+  [
+   100,
+   0,
+   0
+  ]
+ ],
+ "patches": [
+  [
+   0.24,
+   0.3,
+   "sand"
+  ],
+  [
+   0.5,
+   0.56,
+   "water"
+  ]
+ ],
+ "scenery": [
+  {
+   "sprites": [
+    "pole_broken",
+    "wreck",
+    "rock",
+    "pole_broken"
+   ],
+   "every": 7,
+   "near": 8,
+   "far": 14,
+   "side": 0
+  },
+  {
+   "sprites": [
+    "ruin",
+    "ruin",
+    "radar_base"
+   ],
+   "every": 17,
+   "near": 13,
+   "far": 30,
+   "side": 0
+  }
+ ],
+ "landmarks": [
+  [
+   0.33,
+   "radar_base",
+   -12
+  ],
+  [
+   0.64,
+   "ruin",
+   11
+  ],
+  [
+   0.9,
+   "cube_float",
+   -10
+  ]
+ ],
+ "traffic": [
+  "sedan",
+  "hauler",
+  "cubedrone"
+ ],
+ "traffic_density": 1.1,
+ "oncoming": true,
+ "hazards": [
+  [
+   "debris",
+   14
+  ],
+  [
+   "barrier",
+   8
+  ],
+  [
+   "oil",
+   5
+  ],
+  [
+   "drift",
+   4,
+   "rock"
+  ]
+ ],
+ "opponents": [
+  "orion",
+  "cubelegion",
+  "brotherhood",
+  "blackscale",
+  "cubelegion",
+  "orion",
+  "mantid"
+ ],
+ "enforcer": true
+}

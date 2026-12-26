@@ -1,0 +1,112 @@
+{
+ "fists": {
+  "name": "Fists",
+  "damage": 9,
+  "reach": 2.1,
+  "windup": 0.08,
+  "cooldown": 0.3,
+  "push": 2.0,
+  "color": "#d89870",
+  "length": 0,
+  "effect": ""
+ },
+ "staff": {
+  "name": "Ceremonial Staff",
+  "damage": 15,
+  "reach": 2.8,
+  "windup": 0.16,
+  "cooldown": 0.48,
+  "push": 2.6,
+  "color": "#e8b830",
+  "length": 22,
+  "effect": ""
+ },
+ "baton": {
+  "name": "Energy Baton",
+  "damage": 13,
+  "reach": 2.3,
+  "windup": 0.09,
+  "cooldown": 0.34,
+  "push": 2.2,
+  "color": "#40d8f8",
+  "length": 14,
+  "effect": ""
+ },
+ "chain": {
+  "name": "Motorcycle Chain",
+  "damage": 14,
+  "reach": 3.1,
+  "windup": 0.2,
+  "cooldown": 0.55,
+  "push": 2.0,
+  "color": "#a8a8b8",
+  "length": 26,
+  "effect": ""
+ },
+ "club": {
+  "name": "Iron Club",
+  "damage": 19,
+  "reach": 2.4,
+  "windup": 0.22,
+  "cooldown": 0.62,
+  "push": 3.4,
+  "color": "#886040",
+  "length": 18,
+  "effect": ""
+ },
+ "plasma": {
+  "name": "Plasma Club",
+  "damage": 24,
+  "reach": 2.5,
+  "windup": 0.24,
+  "cooldown": 0.7,
+  "push": 3.6,
+  "color": "#60f880",
+  "length": 18,
+  "effect": ""
+ },
+ "shockrod": {
+  "name": "Martian Shock Rod",
+  "damage": 12,
+  "reach": 2.4,
+  "windup": 0.15,
+  "cooldown": 0.55,
+  "push": 1.5,
+  "color": "#f83830",
+  "length": 18,
+  "effect": "stun"
+ },
+ "disruptor": {
+  "name": "Saturnian Disruptor",
+  "damage": 10,
+  "reach": 2.6,
+  "windup": 0.16,
+  "cooldown": 0.6,
+  "push": 1.5,
+  "color": "#c060ff",
+  "length": 16,
+  "effect": "jam"
+ },
+ "scepter": {
+  "name": "Kemetic Scepter",
+  "damage": 17,
+  "reach": 2.6,
+  "windup": 0.14,
+  "cooldown": 0.46,
+  "push": 2.8,
+  "color": "#20c890",
+  "length": 20,
+  "effect": "heal"
+ },
+ "shield": {
+  "name": "Pleiadian Shield",
+  "damage": 8,
+  "reach": 2.0,
+  "windup": 0.1,
+  "cooldown": 0.36,
+  "push": 3.0,
+  "color": "#c8e8ff",
+  "length": 6,
+  "effect": "shield"
+ }
+}

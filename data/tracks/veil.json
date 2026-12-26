@@ -1,0 +1,201 @@
+{
+ "id": "veil",
+ "name": "Highway Beyond the Veil",
+ "theme": "veil",
+ "music": "veil",
+ "blurb": "A road that passes through other people's worlds.",
+ "surface": "crystal",
+ "weather": "spores",
+ "colors": {
+  "ground": [
+   "#301c60",
+   "#281654"
+  ],
+  "road": [
+   "#504878",
+   "#585082"
+  ],
+  "rumble": [
+   "#40e8f8",
+   "#a848f8"
+  ],
+  "lane": "#f8d8ff",
+  "fog": "#8848c8"
+ },
+ "sections": [
+  [
+   80,
+   0,
+   0
+  ],
+  [
+   100,
+   4,
+   16
+  ],
+  [
+   100,
+   -4,
+   -16
+  ],
+  [
+   60,
+   6,
+   0
+  ],
+  [
+   60,
+   -6,
+   0
+  ],
+  [
+   100,
+   0,
+   26
+  ],
+  [
+   60,
+   0,
+   -34
+  ],
+  [
+   120,
+   -3,
+   8
+  ],
+  [
+   90,
+   5,
+   -8
+  ],
+  [
+   60,
+   -6,
+   14
+  ],
+  [
+   60,
+   6,
+   -14
+  ],
+  [
+   140,
+   0,
+   8
+  ],
+  [
+   100,
+   -5,
+   0
+  ],
+  [
+   100,
+   4,
+   0
+  ],
+  [
+   110,
+   0,
+   0
+  ]
+ ],
+ "patches": [
+  [
+   0.35,
+   0.42,
+   "ice"
+  ],
+  [
+   0.6,
+   0.66,
+   "water"
+  ]
+ ],
+ "scenery": [
+  {
+   "sprites": [
+    "shard",
+    "crystal_small",
+    "shard"
+   ],
+   "every": 5,
+   "near": 9,
+   "far": 16,
+   "side": 0
+  },
+  {
+   "sprites": [
+    "veil_gate",
+    "pyramid",
+    "cube_float",
+    "pine",
+    "white_city",
+    "agartha_house"
+   ],
+   "every": 19,
+   "near": 14,
+   "far": 34,
+   "side": 0
+  }
+ ],
+ "landmarks": [
+  [
+   0.15,
+   "veil_gate",
+   -9
+  ],
+  [
+   0.15,
+   "veil_gate",
+   9
+  ],
+  [
+   0.5,
+   "statue_minhapi",
+   -12
+  ],
+  [
+   0.8,
+   "veil_gate",
+   9
+  ],
+  [
+   0.8,
+   "veil_gate",
+   -9
+  ]
+ ],
+ "traffic": [
+  "hover",
+  "walker",
+  "crystal",
+  "sedan"
+ ],
+ "traffic_density": 0.9,
+ "oncoming": true,
+ "hazards": [
+  [
+   "barrier",
+   8
+  ],
+  [
+   "oil",
+   6
+  ],
+  [
+   "drift",
+   6,
+   "shard"
+  ]
+ ],
+ "opponents": [
+  "mantid",
+  "pleiadian",
+  "cubelegion",
+  "blackscale",
+  "brotherhood",
+  "mantid",
+  "cubelegion"
+ ],
+ "enforcer": false
+}

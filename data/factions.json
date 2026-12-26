@@ -1,0 +1,154 @@
+{
+ "brotherhood": {
+  "name": "Brotherhood of Min-Hapi",
+  "short": "BROTHERHOOD",
+  "head": "human",
+  "paint": "#20b070",
+  "suit": "#e8e0c8",
+  "trim": "#e8b830",
+  "emblem": "brotherhood",
+  "aggression": 0.3,
+  "skill": 0.97,
+  "weapons": [
+   "staff",
+   "scepter",
+   "fists"
+  ],
+  "riders": [
+   "Hathra",
+   "Orrin",
+   "Nefret",
+   "Tiy",
+   "Sennu"
+  ],
+  "bio": "Kemetic riders sworn to guard the highways. They carry manuscripts, free prisoners and shield settlements. Allied with the Pleiadian Commonwealth. No oath to them is compulsory.",
+  "portrait": "moshe"
+ },
+ "pleiadian": {
+  "name": "Pleiadian Star Riders",
+  "short": "STAR RIDERS",
+  "head": "nordic",
+  "paint": "#d8e0f0",
+  "suit": "#78b0f0",
+  "trim": "#f8f8ff",
+  "emblem": "pleiadian",
+  "aggression": 0.2,
+  "skill": 1.0,
+  "weapons": [
+   "baton",
+   "fists",
+   "shield"
+  ],
+  "riders": [
+   "Elara",
+   "Caelen",
+   "Ysra",
+   "Tovan",
+   "Liriel"
+  ],
+  "bio": "Riders of the Seven Stars Commonwealth, whose emblem leaves its circle open: unity without assimilation. Fast, precise and slow to strike.",
+  "portrait": "elara"
+ },
+ "blackscale": {
+  "name": "Martian Black Scale Riders",
+  "short": "BLACK SCALE",
+  "head": "reptile",
+  "paint": "#a82018",
+  "suit": "#482028",
+  "trim": "#a06838",
+  "emblem": "blackscale",
+  "aggression": 0.8,
+  "skill": 0.95,
+  "weapons": [
+   "chain",
+   "club",
+   "shockrod",
+   "fists"
+  ],
+  "riders": [
+   "Vrakh",
+   "Zsar",
+   "Kho-Ruun",
+   "Skarn",
+   "Ixath"
+  ],
+  "bio": "Amphibinoid riders loyal to the Kharzathi Empire and the Black Cube beneath Olympus Mons. Heavy machines, heavier hands. Not every amphibinoid follows them.",
+  "portrait": "vrakh"
+ },
+ "cubelegion": {
+  "name": "Saturnian Cube Legion",
+  "short": "CUBE LEGION",
+  "head": "cyborg",
+  "paint": "#483868",
+  "suit": "#787890",
+  "trim": "#b850f8",
+  "emblem": "cubelegion",
+  "aggression": 0.7,
+  "skill": 0.99,
+  "weapons": [
+   "disruptor",
+   "shockrod",
+   "baton"
+  ],
+  "riders": [
+   "Unit VEX",
+   "Warden-6",
+   "Node-44",
+   "Censor",
+   "Kappa"
+  ],
+  "bio": "Enforcers of the Saturnian Machine Dominion. They do not tire, and they jam whatever they cannot catch.",
+  "portrait": "cube"
+ },
+ "mantid": {
+  "name": "Mantid Highway Collective",
+  "short": "MANTID",
+  "head": "mantid",
+  "paint": "#806018",
+  "suit": "#586028",
+  "trim": "#e8a028",
+  "emblem": "mantid",
+  "aggression": 0.4,
+  "skill": 0.96,
+  "weapons": [
+   "baton",
+   "chain",
+   "fists"
+  ],
+  "riders": [
+   "Tz'ira",
+   "Kil'ek",
+   "Xa-Tch",
+   "Imm'ri",
+   "Zeth"
+  ],
+  "bio": "Engineers who build the roads between constructed worlds. Their racing lines look like mistakes until they are far ahead of you.",
+  "portrait": "tzira"
+ },
+ "orion": {
+  "name": "Orion Free Riders",
+  "short": "FREE RIDERS",
+  "head": "human",
+  "paint": "#e87020",
+  "suit": "#885830",
+  "trim": "#a0a8b8",
+  "emblem": "orion",
+  "aggression": 0.55,
+  "skill": 0.97,
+  "weapons": [
+   "chain",
+   "club",
+   "fists",
+   "plasma"
+  ],
+  "riders": [
+   "Dax",
+   "Mirel",
+   "Stav",
+   "Ruko",
+   "Juno"
+  ],
+  "bio": "Mercenaries, smugglers and racers from the Orion Free Systems. Whose side are they on today? Ask what it pays.",
+  "portrait": "dax"
+ }
+}

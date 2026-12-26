@@ -1,0 +1,186 @@
+{
+ "id": "sanctuary",
+ "name": "Sanctuary of the Seven Arms",
+ "theme": "sanctuary",
+ "music": "sanctuary",
+ "blurb": "Ceremonial avenues, emerald gardens and golden monuments.",
+ "surface": "asphalt",
+ "weather": "none",
+ "colors": {
+  "ground": [
+   "#208858",
+   "#1c7c50"
+  ],
+  "road": [
+   "#c0b090",
+   "#b8a888"
+  ],
+  "rumble": [
+   "#e8b830",
+   "#187850"
+  ],
+  "lane": "#e8e8e8",
+  "fog": "#f0b890"
+ },
+ "sections": [
+  [
+   100,
+   0,
+   0
+  ],
+  [
+   140,
+   3,
+   8
+  ],
+  [
+   80,
+   0,
+   -8
+  ],
+  [
+   140,
+   -3,
+   0
+  ],
+  [
+   60,
+   0,
+   12
+  ],
+  [
+   120,
+   2,
+   0
+  ],
+  [
+   100,
+   -4,
+   -12
+  ],
+  [
+   80,
+   4,
+   0
+  ],
+  [
+   160,
+   0,
+   8
+  ],
+  [
+   100,
+   -2,
+   -8
+  ],
+  [
+   140,
+   3,
+   0
+  ],
+  [
+   120,
+   0,
+   0
+  ]
+ ],
+ "patches": [],
+ "scenery": [
+  {
+   "sprites": [
+    "emerald_tree",
+    "column",
+    "emerald_tree",
+    "brazier"
+   ],
+   "every": 5,
+   "near": 9,
+   "far": 12,
+   "side": 0
+  },
+  {
+   "sprites": [
+    "shrine",
+    "obelisk",
+    "pylon",
+    "emerald_tree"
+   ],
+   "every": 17,
+   "near": 12,
+   "far": 24,
+   "side": 0
+  },
+  {
+   "sprites": [
+    "pyramid",
+    "statue_minhapi"
+   ],
+   "every": 71,
+   "near": 28,
+   "far": 45,
+   "side": 0
+  }
+ ],
+ "landmarks": [
+  [
+   0.08,
+   "statue_minhapi",
+   -11
+  ],
+  [
+   0.08,
+   "statue_minhapi",
+   11
+  ],
+  [
+   0.5,
+   "statue_minhapi",
+   -12
+  ],
+  [
+   0.75,
+   "pylon",
+   11
+  ],
+  [
+   0.75,
+   "pylon",
+   -11
+  ],
+  [
+   0.96,
+   "statue_minhapi",
+   11
+  ],
+  [
+   0.96,
+   "statue_minhapi",
+   -11
+  ]
+ ],
+ "traffic": [
+  "sedan"
+ ],
+ "traffic_density": 0.35,
+ "oncoming": true,
+ "hazards": [
+  [
+   "barrier",
+   5
+  ],
+  [
+   "oil",
+   3
+  ]
+ ],
+ "opponents": [
+  "brotherhood",
+  "cubelegion",
+  "cubelegion",
+  "blackscale",
+  "pleiadian",
+  "cubelegion",
+  "mantid"
+ ],
+ "enforcer": false
+}

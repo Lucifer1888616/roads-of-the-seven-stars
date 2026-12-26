@@ -1,0 +1,212 @@
+{
+ "id": "liberation",
+ "name": "The Final Road of Liberation",
+ "theme": "liberation",
+ "music": "liberation",
+ "blurb": "Collapsing Saturnian towers, and beyond them the Lady's sanctuary.",
+ "surface": "asphalt",
+ "weather": "embers",
+ "colors": {
+  "ground": [
+   "#401830",
+   "#381428"
+  ],
+  "road": [
+   "#48404c",
+   "#504856"
+  ],
+  "rumble": [
+   "#e8b830",
+   "#601830"
+  ],
+  "lane": "#e8e8e8",
+  "fog": "#c05048"
+ },
+ "sections": [
+  [
+   100,
+   0,
+   0
+  ],
+  [
+   100,
+   3,
+   10
+  ],
+  [
+   90,
+   -4,
+   8
+  ],
+  [
+   80,
+   0,
+   -18
+  ],
+  [
+   120,
+   5,
+   0
+  ],
+  [
+   120,
+   -5,
+   14
+  ],
+  [
+   60,
+   0,
+   -14
+  ],
+  [
+   140,
+   0,
+   0
+  ],
+  [
+   80,
+   6,
+   8
+  ],
+  [
+   80,
+   -6,
+   -8
+  ],
+  [
+   60,
+   0,
+   20
+  ],
+  [
+   60,
+   0,
+   -28
+  ],
+  [
+   140,
+   -3,
+   0
+  ],
+  [
+   120,
+   4,
+   12
+  ],
+  [
+   120,
+   -2,
+   0
+  ],
+  [
+   100,
+   2,
+   -4
+  ],
+  [
+   160,
+   0,
+   0
+  ]
+ ],
+ "patches": [],
+ "scenery": [
+  {
+   "sprites": [
+    "black_monolith",
+    "ruin",
+    "brazier",
+    "watcher"
+   ],
+   "every": 6,
+   "near": 9,
+   "far": 18,
+   "side": 0
+  },
+  {
+   "sprites": [
+    "cube_float",
+    "mars_fort",
+    "black_monolith",
+    "shrine"
+   ],
+   "every": 19,
+   "near": 13,
+   "far": 28,
+   "side": 0
+  }
+ ],
+ "landmarks": [
+  [
+   0.3,
+   "cube_float",
+   -10
+  ],
+  [
+   0.3,
+   "cube_float",
+   10
+  ],
+  [
+   0.7,
+   "pylon",
+   -11
+  ],
+  [
+   0.85,
+   "statue_minhapi",
+   -11
+  ],
+  [
+   0.85,
+   "statue_minhapi",
+   11
+  ],
+  [
+   0.97,
+   "statue_minhapi",
+   -10
+  ],
+  [
+   0.97,
+   "statue_minhapi",
+   10
+  ]
+ ],
+ "traffic": [
+  "cubedrone",
+  "warwagon",
+  "hauler"
+ ],
+ "traffic_density": 1.0,
+ "oncoming": true,
+ "hazards": [
+  [
+   "barrier",
+   12
+  ],
+  [
+   "debris",
+   12
+  ],
+  [
+   "oil",
+   6
+  ],
+  [
+   "drift",
+   7,
+   "cube_float"
+  ]
+ ],
+ "opponents": [
+  "cubelegion",
+  "blackscale",
+  "cubelegion",
+  "blackscale",
+  "cubelegion",
+  "orion",
+  "cubelegion"
+ ],
+ "enforcer": true
+}

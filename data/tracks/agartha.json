@@ -1,0 +1,185 @@
+{
+ "id": "agartha",
+ "name": "Agartha Underground Circuit",
+ "theme": "agartha",
+ "music": "agartha",
+ "blurb": "Cavern highways beneath lamps of living crystal.",
+ "surface": "crystal",
+ "weather": "none",
+ "colors": {
+  "ground": [
+   "#302848",
+   "#382e54"
+  ],
+  "road": [
+   "#485060",
+   "#505868"
+  ],
+  "rumble": [
+   "#40e8b8",
+   "#283050"
+  ],
+  "lane": "#40e8b8",
+  "fog": "#102848"
+ },
+ "sections": [
+  [
+   90,
+   0,
+   0
+  ],
+  [
+   80,
+   4,
+   -12
+  ],
+  [
+   80,
+   -4,
+   0
+  ],
+  [
+   100,
+   5,
+   -8
+  ],
+  [
+   60,
+   0,
+   6
+  ],
+  [
+   90,
+   -5,
+   0
+  ],
+  [
+   120,
+   2,
+   10
+  ],
+  [
+   80,
+   -3,
+   -10
+  ],
+  [
+   70,
+   4,
+   14
+  ],
+  [
+   100,
+   0,
+   0
+  ],
+  [
+   90,
+   -4,
+   -6
+  ],
+  [
+   110,
+   3,
+   6
+  ],
+  [
+   120,
+   -2,
+   0
+  ],
+  [
+   100,
+   0,
+   0
+  ]
+ ],
+ "patches": [
+  [
+   0.4,
+   0.48,
+   "water"
+  ]
+ ],
+ "scenery": [
+  {
+   "sprites": [
+    "stalagmite",
+    "crystal_small",
+    "crystal_small",
+    "rock"
+   ],
+   "every": 4,
+   "near": 9,
+   "far": 14,
+   "side": 0
+  },
+  {
+   "sprites": [
+    "crystal_big",
+    "agartha_house"
+   ],
+   "every": 17,
+   "near": 12,
+   "far": 24,
+   "side": 0
+  }
+ ],
+ "landmarks": [
+  [
+   0.3,
+   "agartha_house",
+   -13
+  ],
+  [
+   0.6,
+   "crystal_big",
+   10
+  ],
+  [
+   0.6,
+   "crystal_big",
+   -10
+  ],
+  [
+   0.94,
+   "statue_minhapi",
+   -12
+  ]
+ ],
+ "traffic": [
+  "crystal",
+  "sedan"
+ ],
+ "traffic_density": 0.7,
+ "oncoming": true,
+ "hazards": [
+  [
+   "debris",
+   7
+  ],
+  [
+   "barrier",
+   4
+  ],
+  [
+   "oil",
+   3
+  ],
+  [
+   "drift",
+   4,
+   "crystal_small"
+  ]
+ ],
+ "opponents": [
+  "mantid",
+  "brotherhood",
+  "orion",
+  "cubelegion",
+  "mantid",
+  "blackscale",
+  "pleiadian"
+ ],
+ "enforcer": false
+}

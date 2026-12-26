@@ -1,0 +1,182 @@
+{
+ "id": "orion",
+ "name": "Orion Industrial Highway",
+ "theme": "orion",
+ "music": "orion",
+ "blurb": "Factories, cargo ships, neon and very wet tarmac.",
+ "surface": "asphalt",
+ "weather": "rain",
+ "colors": {
+  "ground": [
+   "#483830",
+   "#40302a"
+  ],
+  "road": [
+   "#505058",
+   "#585860"
+  ],
+  "rumble": [
+   "#e87020",
+   "#202028"
+  ],
+  "lane": "#f8d848",
+  "fog": "#603850"
+ },
+ "sections": [
+  [
+   90,
+   0,
+   0
+  ],
+  [
+   60,
+   5,
+   0
+  ],
+  [
+   40,
+   0,
+   0
+  ],
+  [
+   60,
+   -5,
+   0
+  ],
+  [
+   120,
+   0,
+   6
+  ],
+  [
+   80,
+   3,
+   -6
+  ],
+  [
+   60,
+   -6,
+   0
+  ],
+  [
+   60,
+   6,
+   0
+  ],
+  [
+   140,
+   0,
+   10
+  ],
+  [
+   90,
+   -3,
+   -10
+  ],
+  [
+   80,
+   4,
+   8
+  ],
+  [
+   80,
+   0,
+   -8
+  ],
+  [
+   130,
+   -2,
+   0
+  ],
+  [
+   120,
+   2,
+   0
+  ],
+  [
+   80,
+   0,
+   0
+  ]
+ ],
+ "patches": [],
+ "scenery": [
+  {
+   "sprites": [
+    "lamp_post",
+    "lamp_post",
+    "wreck",
+    "rock"
+   ],
+   "every": 8,
+   "near": 8,
+   "far": 10,
+   "side": 0
+  },
+  {
+   "sprites": [
+    "factory",
+    "neon_sign",
+    "cargo_ship",
+    "neon_sign"
+   ],
+   "every": 13,
+   "near": 13,
+   "far": 26,
+   "side": 0
+  }
+ ],
+ "landmarks": [
+  [
+   0.25,
+   "neon_sign",
+   9
+  ],
+  [
+   0.55,
+   "cargo_ship",
+   -14
+  ],
+  [
+   0.93,
+   "factory",
+   13
+  ]
+ ],
+ "traffic": [
+  "hauler",
+  "sedan",
+  "hover"
+ ],
+ "traffic_density": 1.0,
+ "oncoming": true,
+ "hazards": [
+  [
+   "oil",
+   9
+  ],
+  [
+   "barrier",
+   6
+  ],
+  [
+   "debris",
+   5
+  ],
+  [
+   "drift",
+   3,
+   "wreck"
+  ]
+ ],
+ "opponents": [
+  "orion",
+  "orion",
+  "orion",
+  "blackscale",
+  "cubelegion",
+  "mantid",
+  "orion"
+ ],
+ "enforcer": true
+}

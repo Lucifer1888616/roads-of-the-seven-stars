@@ -1,0 +1,162 @@
+{
+ "palm": {
+  "height": 8,
+  "solid": 0.5
+ },
+ "pyramid": {
+  "height": 22,
+  "solid": 7
+ },
+ "statue_minhapi": {
+  "height": 16,
+  "solid": 3
+ },
+ "obelisk": {
+  "height": 11,
+  "solid": 1
+ },
+ "pylon": {
+  "height": 10,
+  "solid": 3.5
+ },
+ "column": {
+  "height": 7,
+  "solid": 0.8
+ },
+ "brazier": {
+  "height": 2.2,
+  "solid": 0.6
+ },
+ "reeds": {
+  "height": 1.6,
+  "solid": 0
+ },
+ "house_nile": {
+  "height": 5,
+  "solid": 2.6
+ },
+ "rock": {
+  "height": 2.4,
+  "solid": 1.4
+ },
+ "pine": {
+  "height": 9,
+  "solid": 0.6
+ },
+ "nordic_temple": {
+  "height": 9,
+  "solid": 4
+ },
+ "runestone": {
+  "height": 4,
+  "solid": 1
+ },
+ "lodge": {
+  "height": 5.5,
+  "solid": 3
+ },
+ "crystal_big": {
+  "height": 10,
+  "solid": 2
+ },
+ "crystal_small": {
+  "height": 2.5,
+  "solid": 1
+ },
+ "stalagmite": {
+  "height": 6,
+  "solid": 1.8
+ },
+ "agartha_house": {
+  "height": 7,
+  "solid": 4
+ },
+ "mars_fort": {
+  "height": 14,
+  "solid": 5.5
+ },
+ "mars_spire": {
+  "height": 10,
+  "solid": 1.8
+ },
+ "mars_banner": {
+  "height": 6,
+  "solid": 0.4
+ },
+ "radar_base": {
+  "height": 8,
+  "solid": 4
+ },
+ "factory": {
+  "height": 14,
+  "solid": 5
+ },
+ "neon_sign": {
+  "height": 7,
+  "solid": 0.5
+ },
+ "cargo_ship": {
+  "height": 8,
+  "solid": 4
+ },
+ "lamp_post": {
+  "height": 8,
+  "solid": 0.3
+ },
+ "black_monolith": {
+  "height": 14,
+  "solid": 2.5
+ },
+ "cube_float": {
+  "height": 8,
+  "solid": 2
+ },
+ "watcher": {
+  "height": 9,
+  "solid": 0.4
+ },
+ "white_city": {
+  "height": 16,
+  "solid": 10
+ },
+ "flyer": {
+  "height": 5,
+  "solid": 0
+ },
+ "mantid_crane": {
+  "height": 14,
+  "solid": 1.5
+ },
+ "bio_pod": {
+  "height": 4.5,
+  "solid": 2
+ },
+ "ruin": {
+  "height": 9,
+  "solid": 4
+ },
+ "pole_broken": {
+  "height": 7,
+  "solid": 0.4
+ },
+ "wreck": {
+  "height": 2.2,
+  "solid": 2
+ },
+ "veil_gate": {
+  "height": 13,
+  "solid": 0.6
+ },
+ "shard": {
+  "height": 7,
+  "solid": 1
+ },
+ "emerald_tree": {
+  "height": 8,
+  "solid": 0.8
+ },
+ "shrine": {
+  "height": 4,
+  "solid": 1.2
+ }
+}

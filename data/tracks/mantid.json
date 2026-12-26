@@ -1,0 +1,196 @@
+{
+ "id": "mantid",
+ "name": "Mantid Construction Zone",
+ "theme": "mantid",
+ "music": "mantid",
+ "blurb": "An unfinished world: ramps, cranes and living machinery.",
+ "surface": "asphalt",
+ "weather": "spores",
+ "colors": {
+  "ground": [
+   "#686830",
+   "#5c5c2a"
+  ],
+  "road": [
+   "#706850",
+   "#787058"
+  ],
+  "rumble": [
+   "#e8a028",
+   "#383818"
+  ],
+  "lane": "#e8e8e8",
+  "fog": "#c8b050"
+ },
+ "sections": [
+  [
+   80,
+   0,
+   0
+  ],
+  [
+   50,
+   6,
+   0
+  ],
+  [
+   50,
+   -6,
+   0
+  ],
+  [
+   80,
+   0,
+   16
+  ],
+  [
+   40,
+   0,
+   -20
+  ],
+  [
+   100,
+   -4,
+   0
+  ],
+  [
+   60,
+   5,
+   8
+  ],
+  [
+   60,
+   -5,
+   -8
+  ],
+  [
+   90,
+   0,
+   14
+  ],
+  [
+   60,
+   0,
+   -18
+  ],
+  [
+   120,
+   3,
+   0
+  ],
+  [
+   80,
+   -6,
+   10
+  ],
+  [
+   80,
+   6,
+   -6
+  ],
+  [
+   140,
+   0,
+   0
+  ],
+  [
+   120,
+   -2,
+   4
+  ],
+  [
+   90,
+   0,
+   0
+  ]
+ ],
+ "patches": [
+  [
+   0.3,
+   0.36,
+   "metal"
+  ],
+  [
+   0.62,
+   0.7,
+   "sand"
+  ]
+ ],
+ "scenery": [
+  {
+   "sprites": [
+    "bio_pod",
+    "rock",
+    "pole_broken"
+   ],
+   "every": 6,
+   "near": 9,
+   "far": 15,
+   "side": 0
+  },
+  {
+   "sprites": [
+    "mantid_crane",
+    "bio_pod",
+    "radar_base"
+   ],
+   "every": 19,
+   "near": 12,
+   "far": 26,
+   "side": 0
+  }
+ ],
+ "landmarks": [
+  [
+   0.4,
+   "mantid_crane",
+   -10
+  ],
+  [
+   0.4,
+   "mantid_crane",
+   10
+  ],
+  [
+   0.88,
+   "veil_gate",
+   9
+  ]
+ ],
+ "traffic": [
+  "walker",
+  "hauler",
+  "crystal"
+ ],
+ "traffic_density": 0.9,
+ "oncoming": true,
+ "hazards": [
+  [
+   "barrier",
+   12
+  ],
+  [
+   "debris",
+   9
+  ],
+  [
+   "oil",
+   4
+  ],
+  [
+   "drift",
+   5,
+   "bio_pod"
+  ]
+ ],
+ "opponents": [
+  "mantid",
+  "mantid",
+  "mantid",
+  "cubelegion",
+  "orion",
+  "mantid",
+  "blackscale"
+ ],
+ "enforcer": false
+}
