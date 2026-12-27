@@ -14,10 +14,16 @@ combat by feel.
 
 ## Play
 
-**From a build.** Run `./tools/build.sh`; it writes archives to `build/`. On Linux unpack
-and run `./min-hapi-roads.x86_64`. On Windows unzip and run `min-hapi-roads.exe`. The
-builds are unsigned, so Windows may ask you to choose *More info*, then *Run anyway*.
-The Windows build has been exported but not yet run on Windows.
+**Download** from the [releases page](https://github.com/Lucifer1888616/roads-of-the-seven-stars/releases/latest).
+Each one is standalone; nothing else needs installing.
+
+| System | File | To run |
+|---|---|---|
+| Windows (64-bit) | `...-windows-x86_64.exe` | Double-click. It is unsigned: choose *More info*, then *Run anyway* |
+| Linux (64-bit) | `...-linux-x86_64.tar.gz` | Unpack, then run `./min-hapi-roads.x86_64` |
+| macOS (Intel and Apple silicon) | `...-macos-universal.zip` | Unzip and open the app. It is not notarised: if macOS blocks it, allow it under **System Settings > Privacy & Security** |
+
+The Windows and macOS builds have been exported but never run on those systems.
 
 **From source.** Install [Godot 4.7.2](https://godotengine.org/download), import
 `project.godot`, and press **F5**.
@@ -61,18 +67,16 @@ difficulties, fullscreen, CRT filter, widescreen (398 x 224) and 320 x 240.
 * Animation inside cutscenes is limited to moving backdrops, gentle portrait motion
   and typed text.
 
-## Export for Linux and Windows
+## Export for Linux, Windows and macOS
 Install the 4.7.2 export templates (**Editor > Manage Export Templates**), then:
 
     ./tools/build.sh
 
-or by hand:
-
-    godot --headless --path . --export-release Linux   build/linux/min-hapi-roads.x86_64
-    godot --headless --path . --export-release Windows build/windows/min-hapi-roads.exe
+The downloads are written to `build/release/`.
 
 Saves and settings are in `~/.local/share/min-hapi-roads/` (Linux) or
-`%APPDATA%\min-hapi-roads\` (Windows).
+`%APPDATA%\min-hapi-roads\` (Windows) or
+`~/Library/Application Support/min-hapi-roads/` (macOS).
 
 ## Credits and licences
 The setting adapts *The Pleiadian Wars: The Black Cube of Mars*, Volumes 1-3,
