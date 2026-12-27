@@ -1,0 +1,3 @@
+78224ea792603682a75cd42629678ca1eb8c655441394163369424a79a969e92  min-hapi-roads-0.1.0-linux-x86_64.tar.gz
+82dbb5964054e8723caf710d609da6bbca32bec378ae3f89da6b622bbb0e11a5  min-hapi-roads-0.1.0-macos-universal.zip
+ca7e306752df152bfe56d1482c10c7fd64db039daedaa4871006a2022f9ec449  min-hapi-roads-0.1.0-windows-x86_64.zip

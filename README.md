@@ -14,12 +14,11 @@ combat by feel.
 
 ## Play
 
-**Download** from the [releases page](https://github.com/Lucifer1888616/roads-of-the-seven-stars/releases/latest).
-Each one is standalone; nothing else needs installing.
+**Download** from [`downloads/`](downloads/). Each one is standalone; nothing else needs installing.
 
 | System | File | To run |
 |---|---|---|
-| Windows (64-bit) | `...-windows-x86_64.exe` | Double-click. It is unsigned: choose *More info*, then *Run anyway* |
+| Windows (64-bit) | `...-windows-x86_64.zip` | Unzip, then double-click `min-hapi-roads.exe`. It is unsigned: choose *More info*, then *Run anyway* |
 | Linux (64-bit) | `...-linux-x86_64.tar.gz` | Unpack, then run `./min-hapi-roads.x86_64` |
 | macOS (Intel and Apple silicon) | `...-macos-universal.zip` | Unzip and open the app. It is not notarised: if macOS blocks it, allow it under **System Settings > Privacy & Security** |
 
@@ -72,7 +71,7 @@ Install the 4.7.2 export templates (**Editor > Manage Export Templates**), then:
 
     ./tools/build.sh
 
-The downloads are written to `build/release/`.
+The downloads are written to `build/release/`; copy them to `downloads/` to publish.
 
 Saves and settings are in `~/.local/share/min-hapi-roads/` (Linux) or
 `%APPDATA%\min-hapi-roads\` (Windows) or

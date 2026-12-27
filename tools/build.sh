@@ -12,11 +12,12 @@ mkdir -p build/linux build/windows build/macos build/release
 "$GODOT" --headless --path . --export-release Linux build/linux/min-hapi-roads.x86_64
 "$GODOT" --headless --path . --export-release Windows build/windows/min-hapi-roads.exe
 "$GODOT" --headless --path . --export-release macOS build/macos/min-hapi-roads-macos.zip
-# Windows: one self-contained .exe. Linux: tar keeps the executable bit. macOS: the zipped .app.
-cp build/windows/min-hapi-roads.exe "build/release/$NAME-windows-x86_64.exe"
+# Windows: one self-contained .exe, zipped to stay under GitHub's 100 MB file limit.
+# Linux: tar keeps the executable bit. macOS: the zipped .app.
+cp -r licenses README.md build/windows/
+(cd build/windows && python3 -c "import shutil; shutil.make_archive('../release/$NAME-windows-x86_64', 'zip', '.')")
 cp -r licenses README.md build/linux/
 tar -C build/linux -czf "build/release/$NAME-linux-x86_64.tar.gz" .
 cp build/macos/min-hapi-roads-macos.zip "build/release/$NAME-macos-universal.zip"
-python3 -c "import shutil; shutil.make_archive('build/release/$NAME-licenses', 'zip', 'licenses')"
 (cd build/release && sha256sum "$NAME"-* > SHA256SUMS.txt)
 ls -l build/release
